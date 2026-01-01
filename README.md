@@ -7,7 +7,6 @@ Passionate about building data-driven systems, optimizing pipelines, and working
 - Working with **data pipelines**, ETL concepts, and preprocessing
 - Exploring **big data tools** like Hadoop and PySpark
 - Designing backend logic and database-driven applications
-- Strengthening foundations in algorithms and system design
 
 ## Currently Improving
 - Distributed data processing  
