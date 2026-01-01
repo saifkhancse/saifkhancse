@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Saif Khan
+I am a data engineer aspirant!
+Passionate about building data-driven systems, optimizing pipelines, and working with scalable backend technologies. I enjoy solving real problems through clean architecture, automation, and efficient data processing.
 
-<!--
-**saifkhancse/saifkhancse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I Focus On
+- Writing clean and efficient code in **Python, SQL, and Java**
+- Working with **data pipelines**, ETL concepts, and preprocessing
+- Exploring **big data tools** like Hadoop and PySpark
+- Designing backend logic and database-driven applications
+- Strengthening foundations in algorithms and system design
 
-Here are some ideas to get you started:
+## Currently Improving
+- Distributed data processing  
+- Cloud & deployment workflows  
+- Advanced SQL and analytics engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
